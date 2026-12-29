@@ -1,16 +1,17 @@
-## Hi there 👋
+---
 
-<!--
-**jaylenhacrez554/jaylenhacrez554** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### :wave: Mateo Demirel
 
-Here are some ideas to get you started:
+**Backend Engineer** · **New York, NY**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Working on a local-first todo app
+- Learning GraphQL
+- Writing C++, Java, JavaScript
+- Interested in game modding, testing, developer tools
+- Fun fact: playing guitar
+
+---
+
+> Keep learning, keep shipping.
+
+---
